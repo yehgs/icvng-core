@@ -2,6 +2,8 @@
 export {
   buildAddressPayload,
   createAddress,
+  updateAddress,
+  disableAddress,
   fetchAddresses,
   pickDefaultAddress,
 } from './addressFlows.js';
